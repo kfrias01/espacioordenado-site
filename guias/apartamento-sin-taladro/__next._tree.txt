@@ -1,0 +1,13 @@
+:HL["/_next/static/chunks/1-b-4-lv4b2gu.css","style"]
+:HL["/_next/static/media/77325a6a4c36b5c4-s.p.201ddt4no241u.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/d8aeca813a9ab546-s.p.18rizl4rsrl42.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/photos/guide-apartment.jpg","image",{"imageSrcSet":"/photos/guide-apartment-1200.jpg 1200w, /photos/guide-apartment.jpg 2400w","imageSizes":"(max-width: 768px) 100vw, 768px","fetchPriority":"high"}]
+:HL["/photos/products/B0D94YXWSB.jpg","image"]
+:HL["/photos/products/B0CKKM82DW.jpg","image"]
+:HL["/photos/products/B0CCCR2Z9V.jpg","image"]
+:HL["/photos/products/B00846FO0I.jpg","image",{"imageSizes":"(max-width: 768px) 100vw, 768px"}]
+:HL["/photos/products/B09FW2R4W1.jpg","image",{"imageSizes":"(max-width: 768px) 100vw, 768px"}]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"slug","t":"d","k":"apartamento-sin-taladro","s":[]},"h":96,"c":"$Q3"}]]
+1:[["children",{"s":"guias","h":64,"c":"$Q2"}]]
+0:{"b":"jejvdW3ZOVlR2kK7cuTKk","t":{"t":{"s":"","h":16,"c":"$Q1"}}}

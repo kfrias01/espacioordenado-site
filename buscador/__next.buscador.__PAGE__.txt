@@ -1,0 +1,27 @@
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/22l291cfetv3m.js"
+4:"/_next/static/chunks/0ug08c29w7-d9.js"
+5:I[39756,["$3","$4"],"default"]
+6:I[37457,["$3","$4"],"default"]
+b:"$Sreact.suspense"
+c:"/_next/static/chunks/0fxfmty6kbosz.js"
+d:I[79331,["$3","$4","$c"],"SpaceFinderQuiz"]
+e:I[97367,["$3","$4"],"OutletBoundary"]
+11:"ViewportBoundary"
+12:I[97367,["$3","$4"],"$11"]
+13:"MetadataBoundary"
+14:I[97367,["$3","$4"],"$13"]
+15:I[27201,["$3","$4"],"IconMark"]
+8:X
+8:C
+9:X
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"mx-auto max-w-6xl px-4 py-12 sm:px-6 sm:py-14","children":[[["$","link",null,{"rel":"canonical","href":"https://espacioordenado.com/buscador/","data-hreflang":"canonical"}],["$","link",null,{"rel":"alternate","hrefLang":"es-US","href":"https://espacioordenado.com/buscador/?lang=es","data-hreflang":"es-US"}],["$","link",null,{"rel":"alternate","hrefLang":"en-US","href":"https://espacioordenado.com/buscador/?lang=en","data-hreflang":"en-US"}],["$","link",null,{"rel":"alternate","hrefLang":"x-default","href":"https://espacioordenado.com/buscador/","data-hreflang":"x-default"}],["$","meta",null,{"property":"og:url","content":"https://espacioordenado.com/buscador/"}],["$","meta",null,{"name":"twitter:url","content":"https://espacioordenado.com/buscador/"}]],[["$","p",null,{"lang":"es","className":"text-xs font-semibold uppercase tracking-[0.18em] text-[var(--terracotta)]","children":"Tres preguntas · unos 30 segundos"}],["$","p",null,{"lang":"en","className":"text-xs font-semibold uppercase tracking-[0.18em] text-[var(--terracotta)]","children":"Three questions · about 30 seconds"}]],[["$","h1",null,{"lang":"es","className":"mt-3 max-w-3xl font-serif text-4xl leading-tight text-[var(--forest)] sm:text-5xl","children":"¿Qué zona te está ganando?"}],["$","h1",null,{"lang":"en","className":"mt-3 max-w-3xl font-serif text-4xl leading-tight text-[var(--forest)] sm:text-5xl","children":"Which zone is winning right now?"}]],[["$","p",null,{"lang":"es","className":"mt-4 max-w-3xl text-base leading-7 text-[var(--ink)]","children":"Toca tres veces. Te mostramos de 3 a 5 piezas de esta lista, y el enlace abre el mismo resultado."}],["$","p",null,{"lang":"en","className":"mt-4 max-w-3xl text-base leading-7 text-[var(--ink)]","children":"Tap three times. We show 3 to 5 pieces from this list, and the link opens the same result."}]],["$","div",null,{"className":"mt-8","children":["$","$b",null,{"fallback":["$","div",null,{"className":"rounded-[1.75rem] border border-[var(--line)] bg-[var(--bg-elevated)] p-7 text-sm text-[var(--muted)]","children":[["$","span",null,{"lang":"es","children":"Un momento…"}],["$","span",null,{"lang":"en","children":"One moment…"}]]}],"children":["$","$Ld",null,{}]}]}]]}],[["$","script","script-0",{"src":"/_next/static/chunks/0fxfmty6kbosz.js","async":true}]],["$","$Le",null,{"children":["$","$b",null,{"name":"Next.MetadataOutlet","children":"$@f"}]}]]}],"p":"$@10","v":null,"s":"$9"}}]]
+1:[["children",{"s":"buscador","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L12",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L14",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$b",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Buscador de espacio en 30 segundos | Espacio Ordenado"}],["$","meta","1",{"name":"description","content":"Responde tres preguntas y recibe de 3 a 5 organizadores para un apartamento pequeño. El precio actual se consulta en Amazon."}],["$","meta","2",{"name":"application-name","content":"Espacio Ordenado / Tidy Space"}],["$","meta","3",{"name":"keywords","content":"organización apartamento pequeño,organizadores de cocina,small apartment organization,under sink organizer,organizador de baño sin taladro,no drill closet organizer"}],["$","meta","4",{"name":"robots","content":"index, follow"}],["$","meta","5",{"property":"og:title","content":"Espacio Ordenado — Organización Sin Taladro para Apartamentos Pequeños"}],["$","meta","6",{"property":"og:description","content":"Organización sin taladro para apartamentos pequeños y cocinas compactas. Medidas honestas y el precio de hoy en Amazon."}],["$","meta","7",{"property":"og:locale","content":"es_US"}],["$","meta","8",{"property":"og:type","content":"website"}],["$","meta","9",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","10",{"name":"twitter:title","content":"Espacio Ordenado — Organización Sin Taladro para Apartamentos Pequeños"}],["$","meta","11",{"name":"twitter:description","content":"Organización sin taladro para apartamentos pequeños y cocinas compactas. Medidas honestas y el precio de hoy en Amazon."}],["$","link","12",{"rel":"icon","href":"/favicon.ico?favicon.117ezoe8m31dk.ico","sizes":"48x48","type":"image/x-icon"}],["$","link","13",{"rel":"icon","href":"/icon.svg"}],["$","$L15","14",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@16","v":null,"s":"$9"}},"u":"$@17","b":"jejvdW3ZOVlR2kK7cuTKk"}
+f:null
+17:true
+9:300
+9:C
+7:"$undefined"
+16:"$undefined"
+10:"$undefined"
