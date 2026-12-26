@@ -1,0 +1,26 @@
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/22l291cfetv3m.js"
+4:"/_next/static/chunks/0ug08c29w7-d9.js"
+5:I[39756,["$3","$4"],"default"]
+6:I[37457,["$3","$4"],"default"]
+b:I[22016,["$3","$4"],""]
+c:I[97367,["$3","$4"],"OutletBoundary"]
+d:"$Sreact.suspense"
+10:"ViewportBoundary"
+11:I[97367,["$3","$4"],"$10"]
+12:"MetadataBoundary"
+13:I[97367,["$3","$4"],"$12"]
+14:I[27201,["$3","$4"],"IconMark"]
+8:X
+8:C
+9:X
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"mx-auto max-w-3xl px-4 py-20 sm:px-6","children":[[["$","h1",null,{"lang":"es","className":"font-serif text-4xl text-[var(--forest)]","children":"Página no encontrada"}],["$","h1",null,{"lang":"en","className":"font-serif text-4xl text-[var(--forest)]","children":"Page not found"}]],[["$","p",null,{"lang":"es","className":"mt-4","children":"Esa página no existe. Vuelve al inicio, abre el buscador o mira los 23 productos."}],["$","p",null,{"lang":"en","className":"mt-4","children":"That page does not exist. Go home, open the finder, or look through the 23 products."}]],["$","$Lb",null,{"href":"/","className":"mt-6 inline-flex rounded-full bg-[var(--terracotta)] px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-[var(--terracotta-hover)]","children":[["$","span",null,{"lang":"es","children":"Volver al inicio"}],["$","span",null,{"lang":"en","children":"Back home"}]]}]]}],null,["$","$Lc",null,{"children":["$","$d",null,{"name":"Next.MetadataOutlet","children":"$@e"}]}]]}],"p":"$@f","v":null,"s":"$9"}}]]
+1:[["children",{"s":"/_not-found","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L11",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L13",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Espacio Ordenado — Organización Sin Taladro para Apartamentos Pequeños"}],["$","meta","1",{"name":"description","content":"Organización sin taladro para apartamentos pequeños y cocinas compactas. Medidas honestas y el precio de hoy en Amazon."}],["$","meta","2",{"name":"application-name","content":"Espacio Ordenado / Tidy Space"}],["$","meta","3",{"name":"keywords","content":"organización apartamento pequeño,organizadores de cocina,small apartment organization,under sink organizer,organizador de baño sin taladro,no drill closet organizer"}],["$","meta","4",{"name":"robots","content":"index, follow"}],["$","meta","5",{"property":"og:title","content":"Espacio Ordenado — Organización Sin Taladro para Apartamentos Pequeños"}],["$","meta","6",{"property":"og:description","content":"Organización sin taladro para apartamentos pequeños y cocinas compactas. Medidas honestas y el precio de hoy en Amazon."}],["$","meta","7",{"property":"og:locale","content":"es_US"}],["$","meta","8",{"property":"og:type","content":"website"}],["$","meta","9",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","10",{"name":"twitter:title","content":"Espacio Ordenado — Organización Sin Taladro para Apartamentos Pequeños"}],["$","meta","11",{"name":"twitter:description","content":"Organización sin taladro para apartamentos pequeños y cocinas compactas. Medidas honestas y el precio de hoy en Amazon."}],["$","link","12",{"rel":"icon","href":"/favicon.ico?favicon.117ezoe8m31dk.ico","sizes":"48x48","type":"image/x-icon"}],["$","link","13",{"rel":"icon","href":"/icon.svg"}],["$","$L14","14",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@15","v":null,"s":"$9"}},"u":"$@16","b":"jejvdW3ZOVlR2kK7cuTKk"}
+e:null
+16:true
+9:300
+9:C
+7:"$undefined"
+15:"$undefined"
+f:"$undefined"
