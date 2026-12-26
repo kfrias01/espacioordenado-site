@@ -1,0 +1,62 @@
+name: sync-assets
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/sync-assets.yml'
+      - '.github/asset-manifest.sha256'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Download binary assets
+        run: |
+          set -euo pipefail
+          base="https://espacio-ordenado.apps.grok.bot"
+          # The live preview build serves identical font bytes under /_next/static/immutable/media/
+          # with different filename suffixes, and the hashed favicon under /favicon.ico.
+          declare -A alt=(
+            ["_next/static/media/12d4e8c1f08b4a66-s.0e__wj8580tc5.woff2"]="_next/static/immutable/media/12d4e8c1f08b4a66-s.1w1m1wqmjasxa.woff2"
+            ["_next/static/media/27446c6183f483f6-s.17cpaqf5jwrt7.woff2"]="_next/static/immutable/media/27446c6183f483f6-s.3p8kkujtjjjxr.woff2"
+            ["_next/static/media/77325a6a4c36b5c4-s.p.201ddt4no241u.woff2"]="_next/static/immutable/media/77325a6a4c36b5c4-s.p.0_0ql_rrmos9c.woff2"
+            ["_next/static/media/9f5a2b9f13a4ecbb-s.35a5cae5tspm2.woff2"]="_next/static/immutable/media/9f5a2b9f13a4ecbb-s.15dvesjzf7814.woff2"
+            ["_next/static/media/a03793faf9ebb2f1-s.35y3qw_ed6cx3.woff2"]="_next/static/immutable/media/a03793faf9ebb2f1-s.2xffwlrnnkk5m.woff2"
+            ["_next/static/media/cabb10e1d7cbc7c1-s.10u7vx61f1ie7.woff2"]="_next/static/immutable/media/cabb10e1d7cbc7c1-s.1y3v-klcv8xov.woff2"
+            ["_next/static/media/d8aeca813a9ab546-s.p.18rizl4rsrl42.woff2"]="_next/static/immutable/media/d8aeca813a9ab546-s.p.08ssgmy_tb90r.woff2"
+            ["_next/static/media/favicon.117ezoe8m31dk.ico"]="favicon.ico"
+          )
+          while read -r hash path; do
+            [ -z "${path:-}" ] && continue
+            src="${alt[$path]:-$path}"
+            mkdir -p "$(dirname "$path")"
+            curl -fsSL --retry 3 -o "$path" "$base/$src"
+          done < <(awk '{print $1, $2}' .github/asset-manifest.sha256)
+
+      - name: Verify SHA-256
+        run: sha256sum -c .github/asset-manifest.sha256
+
+      - name: Commit binaries to main
+        run: |
+          set -euo pipefail
+          rm -rf .binary-upload
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Nothing to commit"
+            exit 0
+          fi
+          git commit -m "Add binary assets for Espacio Ordenado static site"
+          git push origin HEAD:main
