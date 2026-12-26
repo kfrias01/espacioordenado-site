@@ -1,0 +1,10 @@
+:HL["/_next/static/chunks/1-b-4-lv4b2gu.css","style"]
+:HL["/_next/static/media/77325a6a4c36b5c4-s.p.201ddt4no241u.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/d8aeca813a9ab546-s.p.18rizl4rsrl42.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/photos/guide-under-sink.jpg","image",{"imageSrcSet":"/photos/guide-under-sink-1200.jpg 1200w, /photos/guide-under-sink.jpg 2400w","imageSizes":"(max-width: 768px) 100vw, 768px","fetchPriority":"high"}]
+:HL["/photos/products/B0D3LL3VFX.jpg","image",{"imageSizes":"(max-width: 768px) 100vw, 768px"}]
+:HL["/photos/products/B0BNQ56MH5.jpg","image",{"imageSizes":"(max-width: 768px) 100vw, 768px"}]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"slug","t":"d","k":"bajo-fregadero","s":[]},"h":96,"c":"$Q3"}]]
+1:[["children",{"s":"guias","h":64,"c":"$Q2"}]]
+0:{"b":"jejvdW3ZOVlR2kK7cuTKk","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
