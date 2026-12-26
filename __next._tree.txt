@@ -1,0 +1,13 @@
+:HL["/_next/static/chunks/1-b-4-lv4b2gu.css","style"]
+:HL["/_next/static/media/77325a6a4c36b5c4-s.p.201ddt4no241u.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/d8aeca813a9ab546-s.p.18rizl4rsrl42.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/photos/hero-kitchen.jpg","image",{"imageSrcSet":"/photos/hero-kitchen-1200.jpg 1200w, /photos/hero-kitchen.jpg 2400w","imageSizes":"(max-width: 1024px) 100vw, 560px","fetchPriority":"high"}]
+:HL["/photos/hero-kitchen.jpg","image",{"imageSrcSet":"/photos/hero-kitchen-1200.jpg 1200w, /photos/hero-kitchen.jpg 2400w","imageSizes":"100vw","fetchPriority":"auto"}]
+:HL["/photos/guide-under-sink.jpg","image",{"imageSrcSet":"/photos/guide-under-sink-1200.jpg 1200w, /photos/guide-under-sink.jpg 2400w","imageSizes":"(max-width: 640px) 100vw, 50vw","fetchPriority":"auto"}]
+:HL["/photos/guide-pantry.jpg","image",{"imageSrcSet":"/photos/guide-pantry-1200.jpg 1200w, /photos/guide-pantry.jpg 2400w","imageSizes":"(max-width: 640px) 100vw, 50vw","fetchPriority":"auto"}]
+:HL["/photos/guide-small-kitchen.jpg","image",{"imageSrcSet":"/photos/guide-small-kitchen-1200.jpg 1200w, /photos/guide-small-kitchen.jpg 2400w","imageSizes":"(max-width: 640px) 100vw, 50vw","fetchPriority":"auto"}]
+:HL["/photos/guide-checklist.jpg","image",{"imageSrcSet":"/photos/guide-checklist-1200.jpg 1200w, /photos/guide-checklist.jpg 2400w","imageSizes":"(max-width: 640px) 100vw, 50vw","fetchPriority":"auto"}]
+:HL["/photos/guide-bath-closet.jpg","image",{"imageSrcSet":"/photos/guide-bath-closet-1200.jpg 1200w, /photos/guide-bath-closet.jpg 2400w","imageSizes":"(max-width: 640px) 100vw, 50vw","fetchPriority":"auto"}]
+:HL["/photos/guide-apartment.jpg","image",{"imageSrcSet":"/photos/guide-apartment-1200.jpg 1200w, /photos/guide-apartment.jpg 2400w","imageSizes":"(max-width: 640px) 100vw, 50vw","fetchPriority":"auto"}]
+1:[["children",{"s":"__PAGE__","h":128}]]
+0:{"b":"jejvdW3ZOVlR2kK7cuTKk","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
