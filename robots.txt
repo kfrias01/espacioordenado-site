@@ -1,0 +1,5 @@
+User-Agent: *
+Allow: /
+
+Host: https://espacioordenado.com
+Sitemap: https://espacioordenado.com/sitemap.xml
